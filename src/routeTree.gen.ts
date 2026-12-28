@@ -10,33 +10,290 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as HowItWorksRouteImport } from './routes/how-it-works'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as NeedsRouteImport } from './routes/needs'
+import { Route as OpportunitiesRouteImport } from './routes/opportunities'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as RegisterRouteImport } from './routes/register'
+import { Route as ReportConcernRouteImport } from './routes/report-concern'
+import { Route as StoriesRouteImport } from './routes/stories'
+import { Route as AdminChar123SectionChar125RouteImport } from './routes/admin.{-$section}'
+import { Route as BeneficiaryChar123SectionChar125RouteImport } from './routes/beneficiary.{-$section}'
+import { Route as CorporateChar123SectionChar125RouteImport } from './routes/corporate.{-$section}'
+import { Route as DonorChar123SectionChar125RouteImport } from './routes/donor.{-$section}'
+import { Route as NgoChar123SectionChar125RouteImport } from './routes/ngo.{-$section}'
+import { Route as ProjectsIndexRouteImport } from './routes/projects.index'
+import { Route as ProjectsProjectIdRouteImport } from './routes/projects.$projectId'
+import { Route as VolunteerChar123SectionChar125RouteImport } from './routes/volunteer.{-$section}'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowItWorksRoute = HowItWorksRouteImport.update({
+  id: '/how-it-works',
+  path: '/how-it-works',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NeedsRoute = NeedsRouteImport.update({
+  id: '/needs',
+  path: '/needs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OpportunitiesRoute = OpportunitiesRouteImport.update({
+  id: '/opportunities',
+  path: '/opportunities',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegisterRoute = RegisterRouteImport.update({
+  id: '/register',
+  path: '/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReportConcernRoute = ReportConcernRouteImport.update({
+  id: '/report-concern',
+  path: '/report-concern',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StoriesRoute = StoriesRouteImport.update({
+  id: '/stories',
+  path: '/stories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminChar123SectionChar125Route =
+  AdminChar123SectionChar125RouteImport.update({
+    id: '/admin/{-$section}',
+    path: '/admin/{-$section}',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BeneficiaryChar123SectionChar125Route =
+  BeneficiaryChar123SectionChar125RouteImport.update({
+    id: '/beneficiary/{-$section}',
+    path: '/beneficiary/{-$section}',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CorporateChar123SectionChar125Route =
+  CorporateChar123SectionChar125RouteImport.update({
+    id: '/corporate/{-$section}',
+    path: '/corporate/{-$section}',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DonorChar123SectionChar125Route =
+  DonorChar123SectionChar125RouteImport.update({
+    id: '/donor/{-$section}',
+    path: '/donor/{-$section}',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NgoChar123SectionChar125Route =
+  NgoChar123SectionChar125RouteImport.update({
+    id: '/ngo/{-$section}',
+    path: '/ngo/{-$section}',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ProjectsIndexRoute = ProjectsIndexRouteImport.update({
+  id: '/projects/',
+  path: '/projects/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsProjectIdRoute = ProjectsProjectIdRouteImport.update({
+  id: '/projects/$projectId',
+  path: '/projects/$projectId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VolunteerChar123SectionChar125Route =
+  VolunteerChar123SectionChar125RouteImport.update({
+    id: '/volunteer/{-$section}',
+    path: '/volunteer/{-$section}',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/login': typeof LoginRoute
+  '/needs': typeof NeedsRoute
+  '/opportunities': typeof OpportunitiesRoute
+  '/privacy': typeof PrivacyRoute
+  '/register': typeof RegisterRoute
+  '/report-concern': typeof ReportConcernRoute
+  '/stories': typeof StoriesRoute
+  '/admin/{-$section}': typeof AdminChar123SectionChar125Route
+  '/beneficiary/{-$section}': typeof BeneficiaryChar123SectionChar125Route
+  '/corporate/{-$section}': typeof CorporateChar123SectionChar125Route
+  '/donor/{-$section}': typeof DonorChar123SectionChar125Route
+  '/ngo/{-$section}': typeof NgoChar123SectionChar125Route
+  '/projects/$projectId': typeof ProjectsProjectIdRoute
+  '/volunteer/{-$section}': typeof VolunteerChar123SectionChar125Route
+  '/projects/': typeof ProjectsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/login': typeof LoginRoute
+  '/needs': typeof NeedsRoute
+  '/opportunities': typeof OpportunitiesRoute
+  '/privacy': typeof PrivacyRoute
+  '/register': typeof RegisterRoute
+  '/report-concern': typeof ReportConcernRoute
+  '/stories': typeof StoriesRoute
+  '/admin/{-$section}': typeof AdminChar123SectionChar125Route
+  '/beneficiary/{-$section}': typeof BeneficiaryChar123SectionChar125Route
+  '/corporate/{-$section}': typeof CorporateChar123SectionChar125Route
+  '/donor/{-$section}': typeof DonorChar123SectionChar125Route
+  '/ngo/{-$section}': typeof NgoChar123SectionChar125Route
+  '/projects/$projectId': typeof ProjectsProjectIdRoute
+  '/volunteer/{-$section}': typeof VolunteerChar123SectionChar125Route
+  '/projects': typeof ProjectsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
+  '/how-it-works': typeof HowItWorksRoute
+  '/login': typeof LoginRoute
+  '/needs': typeof NeedsRoute
+  '/opportunities': typeof OpportunitiesRoute
+  '/privacy': typeof PrivacyRoute
+  '/register': typeof RegisterRoute
+  '/report-concern': typeof ReportConcernRoute
+  '/stories': typeof StoriesRoute
+  '/admin/{-$section}': typeof AdminChar123SectionChar125Route
+  '/beneficiary/{-$section}': typeof BeneficiaryChar123SectionChar125Route
+  '/corporate/{-$section}': typeof CorporateChar123SectionChar125Route
+  '/donor/{-$section}': typeof DonorChar123SectionChar125Route
+  '/ngo/{-$section}': typeof NgoChar123SectionChar125Route
+  '/projects/$projectId': typeof ProjectsProjectIdRoute
+  '/volunteer/{-$section}': typeof VolunteerChar123SectionChar125Route
+  '/projects/': typeof ProjectsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/faq'
+    | '/how-it-works'
+    | '/login'
+    | '/needs'
+    | '/opportunities'
+    | '/privacy'
+    | '/register'
+    | '/report-concern'
+    | '/stories'
+    | '/admin/{-$section}'
+    | '/beneficiary/{-$section}'
+    | '/corporate/{-$section}'
+    | '/donor/{-$section}'
+    | '/ngo/{-$section}'
+    | '/projects/$projectId'
+    | '/volunteer/{-$section}'
+    | '/projects/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/faq'
+    | '/how-it-works'
+    | '/login'
+    | '/needs'
+    | '/opportunities'
+    | '/privacy'
+    | '/register'
+    | '/report-concern'
+    | '/stories'
+    | '/admin/{-$section}'
+    | '/beneficiary/{-$section}'
+    | '/corporate/{-$section}'
+    | '/donor/{-$section}'
+    | '/ngo/{-$section}'
+    | '/projects/$projectId'
+    | '/volunteer/{-$section}'
+    | '/projects'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/faq'
+    | '/how-it-works'
+    | '/login'
+    | '/needs'
+    | '/opportunities'
+    | '/privacy'
+    | '/register'
+    | '/report-concern'
+    | '/stories'
+    | '/admin/{-$section}'
+    | '/beneficiary/{-$section}'
+    | '/corporate/{-$section}'
+    | '/donor/{-$section}'
+    | '/ngo/{-$section}'
+    | '/projects/$projectId'
+    | '/volunteer/{-$section}'
+    | '/projects/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  FaqRoute: typeof FaqRoute
+  HowItWorksRoute: typeof HowItWorksRoute
+  LoginRoute: typeof LoginRoute
+  NeedsRoute: typeof NeedsRoute
+  OpportunitiesRoute: typeof OpportunitiesRoute
+  PrivacyRoute: typeof PrivacyRoute
+  RegisterRoute: typeof RegisterRoute
+  ReportConcernRoute: typeof ReportConcernRoute
+  StoriesRoute: typeof StoriesRoute
+  AdminChar123SectionChar125Route: typeof AdminChar123SectionChar125Route
+  BeneficiaryChar123SectionChar125Route: typeof BeneficiaryChar123SectionChar125Route
+  CorporateChar123SectionChar125Route: typeof CorporateChar123SectionChar125Route
+  DonorChar123SectionChar125Route: typeof DonorChar123SectionChar125Route
+  NgoChar123SectionChar125Route: typeof NgoChar123SectionChar125Route
+  ProjectsProjectIdRoute: typeof ProjectsProjectIdRoute
+  VolunteerChar123SectionChar125Route: typeof VolunteerChar123SectionChar125Route
+  ProjectsIndexRoute: typeof ProjectsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +305,163 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-it-works': {
+      id: '/how-it-works'
+      path: '/how-it-works'
+      fullPath: '/how-it-works'
+      preLoaderRoute: typeof HowItWorksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/needs': {
+      id: '/needs'
+      path: '/needs'
+      fullPath: '/needs'
+      preLoaderRoute: typeof NeedsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/opportunities': {
+      id: '/opportunities'
+      path: '/opportunities'
+      fullPath: '/opportunities'
+      preLoaderRoute: typeof OpportunitiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/register': {
+      id: '/register'
+      path: '/register'
+      fullPath: '/register'
+      preLoaderRoute: typeof RegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/report-concern': {
+      id: '/report-concern'
+      path: '/report-concern'
+      fullPath: '/report-concern'
+      preLoaderRoute: typeof ReportConcernRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stories': {
+      id: '/stories'
+      path: '/stories'
+      fullPath: '/stories'
+      preLoaderRoute: typeof StoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/{-$section}': {
+      id: '/admin/{-$section}'
+      path: '/admin/{-$section}'
+      fullPath: '/admin/{-$section}'
+      preLoaderRoute: typeof AdminChar123SectionChar125RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/beneficiary/{-$section}': {
+      id: '/beneficiary/{-$section}'
+      path: '/beneficiary/{-$section}'
+      fullPath: '/beneficiary/{-$section}'
+      preLoaderRoute: typeof BeneficiaryChar123SectionChar125RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/corporate/{-$section}': {
+      id: '/corporate/{-$section}'
+      path: '/corporate/{-$section}'
+      fullPath: '/corporate/{-$section}'
+      preLoaderRoute: typeof CorporateChar123SectionChar125RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/donor/{-$section}': {
+      id: '/donor/{-$section}'
+      path: '/donor/{-$section}'
+      fullPath: '/donor/{-$section}'
+      preLoaderRoute: typeof DonorChar123SectionChar125RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ngo/{-$section}': {
+      id: '/ngo/{-$section}'
+      path: '/ngo/{-$section}'
+      fullPath: '/ngo/{-$section}'
+      preLoaderRoute: typeof NgoChar123SectionChar125RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/': {
+      id: '/projects/'
+      path: '/projects'
+      fullPath: '/projects/'
+      preLoaderRoute: typeof ProjectsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/$projectId': {
+      id: '/projects/$projectId'
+      path: '/projects/$projectId'
+      fullPath: '/projects/$projectId'
+      preLoaderRoute: typeof ProjectsProjectIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/volunteer/{-$section}': {
+      id: '/volunteer/{-$section}'
+      path: '/volunteer/{-$section}'
+      fullPath: '/volunteer/{-$section}'
+      preLoaderRoute: typeof VolunteerChar123SectionChar125RouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  FaqRoute: FaqRoute,
+  HowItWorksRoute: HowItWorksRoute,
+  LoginRoute: LoginRoute,
+  NeedsRoute: NeedsRoute,
+  OpportunitiesRoute: OpportunitiesRoute,
+  PrivacyRoute: PrivacyRoute,
+  RegisterRoute: RegisterRoute,
+  ReportConcernRoute: ReportConcernRoute,
+  StoriesRoute: StoriesRoute,
+  AdminChar123SectionChar125Route: AdminChar123SectionChar125Route,
+  BeneficiaryChar123SectionChar125Route: BeneficiaryChar123SectionChar125Route,
+  CorporateChar123SectionChar125Route: CorporateChar123SectionChar125Route,
+  DonorChar123SectionChar125Route: DonorChar123SectionChar125Route,
+  NgoChar123SectionChar125Route: NgoChar123SectionChar125Route,
+  ProjectsProjectIdRoute: ProjectsProjectIdRoute,
+  VolunteerChar123SectionChar125Route: VolunteerChar123SectionChar125Route,
+  ProjectsIndexRoute: ProjectsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
